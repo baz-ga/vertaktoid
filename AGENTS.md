@@ -42,7 +42,7 @@
 - Labels are lowercase, issue types are capitalized; don't create new labels or types without asking
 
 ## Behaviour
-- Create plans as markdown files before implementing
+- Create plans as markdown files in `docs/plans/` before implementing
 - Only implement if asked to do so
 - If you're unsure about something don't assume or infer but ask
 - Keep to the currently edited file if not asked to do otherwise

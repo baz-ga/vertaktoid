@@ -13,7 +13,11 @@ An issue is a report or a request, never the fix itself. Classify issues by thei
 | `Task` | A specific piece of work without user-visible change: maintenance, dependency updates, build, CI, refactoring |
 | `Question` | Request for information or clarification |
 
-Issue types are defined for the whole baz-ga organization. The labels `good first issue` and `help wanted` can be added to issues for triage.
+The labels `good first issue` and `help wanted` can be added to issues for triage.
+
+>[!NOTE]
+> **For admins:**
+> Please be aware that GitHub issue types are defined on the organization level.
 
 ### Closing issues
 
